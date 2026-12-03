@@ -16,6 +16,12 @@
   <img height="180em" src="https://github-readme-stats-pink-two-75.vercel.app/api/top-langs?username=seraph27&theme=dracula&hide_border=true&layout=compact&langs_count=8&hide=html,css" />
 </p>
 
+### 2026 GitHub Wrapped
+
+This year I worked on WhiteBox and my clip studio, @level5esper.
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=seraph27&theme=0)](https://git-wrapped.com/profiles/seraph27)
+
 ### stack
 
 **languages**
