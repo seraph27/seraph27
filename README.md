@@ -23,9 +23,9 @@
 
 | area | current |
 | --- | --- |
-| competitive programming | CM &middot; [3rd / 4,428 in ICPC 2026 Huawei](https://seraph.tw/blog/icpc-huawei-2026) |
+| competitive programming | Expert &middot; [3rd / 4,428 in ICPC 2026 Huawei](https://codeforces.com/contest/2251/standings) |
 | ml systems | JAX/XLA &amp; custom GPU/TPU kernels |
-| full-stack &amp; agentic | building @ lunabill &amp; [whitebox.ac](https://whitebox.ac) |
+| work | founding engineer @ lunabill (YC F25) &middot; [whitebox.ac](https://whitebox.ac) |
 | environment | macOS &middot; Neovim &middot; tmux ([dotfiles](https://github.com/seraph27/configs)) |
 | piano | ballade no. 1 |
 
